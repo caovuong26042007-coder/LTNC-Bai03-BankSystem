@@ -18,7 +18,7 @@ public abstract class Account {
     // Vi phạm: Tên biến instance bắt đầu bằng dấu gạch dưới hoặc quá ngắn, không rõ nghĩa (solved)
     private long accountNumber;
     private double balance;
-    protected List<Transaction> list
+    protected List<Transaction> list;
 
     // Vi phạm: Thụt lề (Indentation) không đồng nhất, không dùng 2 spaces theo chuẩn Google (?)
     public Account(long accountNumber, double balance) {
